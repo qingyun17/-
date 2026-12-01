@@ -37,3 +37,4 @@ python src/analyze.py --input rerun/predictions.jsonl --output rerun
 ## 評分
 
 嚴格匹配只去除首尾空白。寬鬆取值抽出獨立三位數，去除題目識別碼與重複值後，若唯一剩餘值是正解就計為答對。以題組為單位進行 5,000 次百分位 bootstrap。配對差異使用同一題在兩種條件的得分差。
+
